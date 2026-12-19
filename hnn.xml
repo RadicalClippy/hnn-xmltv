@@ -5,84 +5,6 @@
     <display-name>Watch HNN Live</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/9A86A052-6EA7-459F-BBF1-895477233914/0-16x9.jpg?width=250" />
   </channel>
-  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now First at 4:30</title>
-    <desc lang="en">Hawaii News Now delivers breaking news, First Alert Weather and First Alert Traffic to get you on the road safely. The HNN team offers live reports covering Oahu and the neighbor islands.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462745/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797635462421" />
-  </programme>
-  <programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 5:00</title>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/495a8717-fbac-48d7-8e70-8a64954992fc/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776909048583" />
-  </programme>
-  <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 5:30pm</title>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/3414d544-3232-4472-8a9d-26d216e3f28a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776908395889" />
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 6:00</title>
-    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/cfdafdfd-5c4b-49f5-9ccc-85871e32987a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954872730" />
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 6:30</title>
-    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/0cc8cf95-d0f7-442d-998f-29b1828ee798/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954673892" />
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 5:00</title>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/495a8717-fbac-48d7-8e70-8a64954992fc/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776909048583" />
-  </programme>
-  <programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 5:30pm</title>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/3414d544-3232-4472-8a9d-26d216e3f28a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776908395889" />
-  </programme>
-  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 6:00</title>
-    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/cfdafdfd-5c4b-49f5-9ccc-85871e32987a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954872730" />
-  </programme>
-  <programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 6:30</title>
-    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/0cc8cf95-d0f7-442d-998f-29b1828ee798/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954673892" />
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219073500 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 9:00</title>
-    <desc lang="en">You don't have to stay up late to get caught up on the news of the day. At 9p, Hawaii News Now covers the major stories of the day, breaking news and your First Alert Weather forecast.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462743/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1785482618060" />
-  </programme>
-  <programme start="20261219073500 +0000" stop="20261219080000 +0000" channel="2001">
-    <title lang="en">Uncovered: ANF Investigates</title>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/fa3e432c-bead-439e-8f2c-c2c52ff87fad/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1791927579426" />
-  </programme>
-  <programme start="20261219080000 +0000" stop="20261219083500 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 10:00</title>
-    <desc lang="en">Breaking news, major stories of the day and First Alert Weather get you informed and ready for tomorrow. The Hawaii News Now team delivers a fast-paced newscast at 10p.</desc>
-    <category lang="en">News</category>
-    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw2OBGMtfo5wdRz0ZZmP0jac.png" />
-  </programme>
-  <programme start="20261219083500 +0000" stop="20261219091000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 10:00</title>
-    <desc lang="en">Breaking news, major stories of the day and First Alert Weather get you informed and ready for tomorrow. The Hawaii News Now team delivers a fast-paced newscast at 10p.</desc>
-    <category lang="en">News</category>
-    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw2OBGMtfo5wdRz0ZZmP0jac.png" />
-  </programme>
-  <programme start="20261219091000 +0000" stop="20261219093000 +0000" channel="2001">
-    <title lang="en">The Good Side Holiday Special</title>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/7eb46da0-fec8-4b04-ac9a-5ef38a6f6715/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1786737469303" />
-  </programme>
   <programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="2001">
     <title lang="en">InvestigateTV+</title>
     <category lang="en">News</category>
@@ -266,13 +188,13 @@
     <title lang="en">Hawaii News Now at 9:00</title>
     <desc lang="en">You don't have to stay up late to get caught up on the news of the day. At 9p, Hawaii News Now covers the major stories of the day, breaking news and your First Alert Weather forecast.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462743/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1785482618060" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZwyzkoEXbO-L3NBThbtoNuS0.png" />
   </programme>
   <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="2001">
     <title lang="en">Hawaii News Now at 9:00</title>
     <desc lang="en">You don't have to stay up late to get caught up on the news of the day. At 9p, Hawaii News Now covers the major stories of the day, breaking news and your First Alert Weather forecast.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462743/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1785482618060" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZwyzkoEXbO-L3NBThbtoNuS0.png" />
   </programme>
   <programme start="20261220080000 +0000" stop="20261220083500 +0000" channel="2001">
     <title lang="en">Hawaii News Now at 10</title>
@@ -474,7 +396,7 @@
     <title lang="en">Hawaii News Now at 9:00</title>
     <desc lang="en">You don't have to stay up late to get caught up on the news of the day. At 9p, Hawaii News Now covers the major stories of the day, breaking news and your First Alert Weather forecast.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462743/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1785482618060" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZwyzkoEXbO-L3NBThbtoNuS0.png" />
   </programme>
   <programme start="20261221073500 +0000" stop="20261221080000 +0000" channel="2001">
     <title lang="en">The Good Side Holiday Special</title>
@@ -660,7 +582,7 @@
     <title lang="en">Hawaii News Now First at 4:30</title>
     <desc lang="en">Hawaii News Now delivers breaking news, First Alert Weather and First Alert Traffic to get you on the road safely. The HNN team offers live reports covering Oahu and the neighbor islands.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462745/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797635462421" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw0jcjUKBPT2NY4T4546eWRQ.png" />
   </programme>
   <programme start="20261222030000 +0000" stop="20261222033000 +0000" channel="2001">
     <title lang="en">Hawaii News Now at 5:00</title>
@@ -710,7 +632,7 @@
     <title lang="en">Hawaii News Now at 9:00</title>
     <desc lang="en">You don't have to stay up late to get caught up on the news of the day. At 9p, Hawaii News Now covers the major stories of the day, breaking news and your First Alert Weather forecast.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462743/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1785482618060" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZwyzkoEXbO-L3NBThbtoNuS0.png" />
   </programme>
   <programme start="20261222073500 +0000" stop="20261222080000 +0000" channel="2001">
     <title lang="en">Uncovered: ANF Investigates</title>
@@ -895,7 +817,7 @@
     <title lang="en">Hawaii News Now First at 4:30</title>
     <desc lang="en">Hawaii News Now delivers breaking news, First Alert Weather and First Alert Traffic to get you on the road safely. The HNN team offers live reports covering Oahu and the neighbor islands.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462745/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797635462421" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw0jcjUKBPT2NY4T4546eWRQ.png" />
   </programme>
   <programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="2001">
     <title lang="en">Hawaii News Now at 5:00</title>
@@ -923,7 +845,7 @@
     <title lang="en">Hawaii News Now First at 4:30</title>
     <desc lang="en">Hawaii News Now delivers breaking news, First Alert Weather and First Alert Traffic to get you on the road safely. The HNN team offers live reports covering Oahu and the neighbor islands.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462745/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797635462421" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw0jcjUKBPT2NY4T4546eWRQ.png" />
   </programme>
   <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="2001">
     <title lang="en">Hawaii News Now at 5:00</title>
@@ -945,7 +867,7 @@
     <title lang="en">Hawaii News Now at 9:00</title>
     <desc lang="en">You don't have to stay up late to get caught up on the news of the day. At 9p, Hawaii News Now covers the major stories of the day, breaking news and your First Alert Weather forecast.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462743/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1785482618060" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZwyzkoEXbO-L3NBThbtoNuS0.png" />
   </programme>
   <programme start="20261223073500 +0000" stop="20261223080000 +0000" channel="2001">
     <title lang="en">Uncovered: ANF Investigates</title>
@@ -1130,7 +1052,7 @@
     <title lang="en">Hawaii News Now First at 4:30</title>
     <desc lang="en">Hawaii News Now delivers breaking news, First Alert Weather and First Alert Traffic to get you on the road safely. The HNN team offers live reports covering Oahu and the neighbor islands.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462745/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797635462421" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw0jcjUKBPT2NY4T4546eWRQ.png" />
   </programme>
   <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="2001">
     <title lang="en">Hawaii News Now at 5:00</title>
@@ -1180,7 +1102,7 @@
     <title lang="en">Hawaii News Now at 9:00</title>
     <desc lang="en">You don't have to stay up late to get caught up on the news of the day. At 9p, Hawaii News Now covers the major stories of the day, breaking news and your First Alert Weather forecast.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462743/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1785482618060" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZwyzkoEXbO-L3NBThbtoNuS0.png" />
   </programme>
   <programme start="20261224073500 +0000" stop="20261224080000 +0000" channel="2001">
     <title lang="en">Uncovered: ANF Investigates</title>
@@ -1365,7 +1287,7 @@
     <title lang="en">Hawaii News Now First at 4:30</title>
     <desc lang="en">Hawaii News Now delivers breaking news, First Alert Weather and First Alert Traffic to get you on the road safely. The HNN team offers live reports covering Oahu and the neighbor islands.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462745/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797635462421" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw0jcjUKBPT2NY4T4546eWRQ.png" />
   </programme>
   <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="2001">
     <title lang="en">Hawaii News Now at 5:00</title>
@@ -1398,7 +1320,7 @@
     <title lang="en">Hawaii News Now First at 4:30</title>
     <desc lang="en">Hawaii News Now delivers breaking news, First Alert Weather and First Alert Traffic to get you on the road safely. The HNN team offers live reports covering Oahu and the neighbor islands.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462745/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797635462421" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw0jcjUKBPT2NY4T4546eWRQ.png" />
   </programme>
   <programme start="20261225060000 +0000" stop="20261225063000 +0000" channel="2001">
     <title lang="en">Hawaii News Now at 5:00</title>
@@ -1414,7 +1336,7 @@
     <title lang="en">Hawaii News Now at 9:00</title>
     <desc lang="en">You don't have to stay up late to get caught up on the news of the day. At 9p, Hawaii News Now covers the major stories of the day, breaking news and your First Alert Weather forecast.</desc>
     <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8462743/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1785482618060" />
+    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZwyzkoEXbO-L3NBThbtoNuS0.png" />
   </programme>
   <programme start="20261225073500 +0000" stop="20261225080000 +0000" channel="2001">
     <title lang="en">Uncovered: ANF Investigates</title>
@@ -1633,5 +1555,81 @@
     <title lang="en">Hawaii News Now at 5:00</title>
     <category lang="en">News</category>
     <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/495a8717-fbac-48d7-8e70-8a64954992fc/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776909048583" />
+  </programme>
+  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 5:30pm</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/3414d544-3232-4472-8a9d-26d216e3f28a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776908395889" />
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 6:00</title>
+    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/cfdafdfd-5c4b-49f5-9ccc-85871e32987a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954872730" />
+  </programme>
+  <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 6:30</title>
+    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/0cc8cf95-d0f7-442d-998f-29b1828ee798/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954673892" />
+  </programme>
+  <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 5:00</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/495a8717-fbac-48d7-8e70-8a64954992fc/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776909048583" />
+  </programme>
+  <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 5:30pm</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/3414d544-3232-4472-8a9d-26d216e3f28a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776908395889" />
+  </programme>
+  <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 6:00</title>
+    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/cfdafdfd-5c4b-49f5-9ccc-85871e32987a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954872730" />
+  </programme>
+  <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 6:30</title>
+    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/0cc8cf95-d0f7-442d-998f-29b1828ee798/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954673892" />
+  </programme>
+  <programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="2001">
+    <title lang="en">The Good Side Holiday Special</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/198cf831-6ed6-40fd-94ce-3ea3573ec99f/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1786845103198" />
+  </programme>
+  <programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="2001">
+    <title lang="en">InvestigateTV+</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/27c3750a-b863-4b4e-ad92-cdb1b6b84a94/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797204532512" />
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="2001">
+    <title lang="en">InvestigateTV+</title>
+    <desc lang="en">An examination and discussion of politics, personal finance, reports of government corruption, consumer alerts and healthcare issues.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/939cd888-a2d6-4098-bb2f-7d5521215966/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1786995684134" />
+  </programme>
+  <programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="2001">
+    <title lang="en">Aging Untold</title>
+    <desc lang="en">Experts share aging, health and caregiving advice for people entering a new chapter of life.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/f8945c37-95f8-4a5d-909d-4efb89d10dd0/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1786741034774" />
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="2001">
+    <title lang="en">The Good Side</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/403f1b8a-b2bc-4f08-a0ca-4536c148b1e3/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1786737603865" />
+  </programme>
+  <programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="2001">
+    <title lang="en">Uncovered: ANF Investigates</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/5166815c-08d6-4325-bcc1-749da60b5363/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1786748628321" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="2001">
+    <title lang="en">The Good Side Holiday Special</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/03e02df9-9fc7-49d8-9842-6deb0ce16e66/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797201600424" />
   </programme>
 </tv>
