@@ -5,119 +5,6 @@
     <display-name>Watch HNN Live</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/9A86A052-6EA7-459F-BBF1-895477233914/0-16x9.jpg?width=250" />
   </channel>
-  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now: Sunrise at 5:00</title>
-    <desc lang="en">Get ready for the day with Hawaii News Now Sunrise. Breaking news from overnight, First Alert Weather and First Alert Traffic all help you to begin your day informed and prepared.</desc>
-    <category lang="en">News</category>
-    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw3098de43SxUYqZGdY2LJ3w.png" />
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now: Sunrise at 6:00</title>
-    <desc lang="en">Get ready for the day with Hawaii News Now Sunrise. Breaking news from overnight, First Alert Weather and First Alert Traffic all help you to begin your day informed and prepared.</desc>
-    <category lang="en">News</category>
-    <icon src="https://cdn.titantv.com/RSCrxXxY3ThGwQaqUkmZw3qf4_VI_W2R9XUZcud2ULI.png" />
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now: Sunrise at 7:00am</title>
-    <desc lang="en">Get ready for the day with Hawaii News Now Sunrise. Breaking news from overnight, First Alert Weather and First Alert Traffic all help you to begin your day informed and prepared.</desc>
-    <category lang="en">News</category>
-    <icon src="https://cdn.titantv.com/HKBhDvqFjdsYyjDfak7q7tD_T12NkMVnM1Q36zAFSn0.png" />
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now: Sunrise at 8:00</title>
-    <desc lang="en">Get ready for the day with Hawaii News Now Sunrise. Breaking news from overnight, First Alert Weather and First Alert Traffic all help you to begin your day informed and prepared.</desc>
-    <category lang="en">News</category>
-    <icon src="https://cdn.titantv.com/HKBhDvqFjdsYyjDfak7q7nwzk7EZ-4KTIFbpFhbGHRg.png" />
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="2001">
-    <title lang="en">InvestigateTV+</title>
-    <desc lang="en">In-depth reporting from award-winning journalists around the United States, uncovering solutions to help your family.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/ab6ff76f-720a-4d41-a213-173132c156c6/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797124506715" />
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="2001">
-    <title lang="en">InvestigateTV+</title>
-    <desc lang="en">In-depth reporting from award-winning journalists around the United States, uncovering solutions to help your family.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/f13a8ea6-eb30-4bbc-a0a1-e7ccb80a6fa9/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797124558293" />
-  </programme>
-  <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="2001">
-    <title lang="en">Aging Untold</title>
-    <desc lang="en">Experts share aging, health and caregiving advice for people entering a new chapter of life.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8df1a93e-5430-412a-b170-2b9fae001f17/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797124907595" />
-  </programme>
-  <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="2001">
-    <title lang="en">Aging Untold</title>
-    <desc lang="en">Experts share aging, health and caregiving advice for people entering a new chapter of life.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/7b491c26-2812-4924-a76c-4ca97fd886d9/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797124988690" />
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="2001">
-    <title lang="en">Covering the Cost</title>
-    <desc lang="en">First Hawaiian Bank CEO on the cost of living in Hawaii.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/32e16e4e-c2da-4e4a-aa85-f97fad1e7e92/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1798056225531" />
-  </programme>
-  <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="2001">
-    <title lang="en">This is Now: Midday Newscast</title>
-    <desc lang="en">Catch up on news from all over Hawaii with live reports from our digital news center. Ashley Nagaoka and Dillon Ancheta bring you breaking news and trending topics in this midday report.</desc>
-    <category lang="en">News</category>
-    <icon src="https://cdn.titantv.com/RSCrxXxY3Tg9dwX8QXf5xwrJbpO_vIxPysVtPUpXHPA.png" />
-  </programme>
-  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="2001">
-    <title lang="en">We the People: Celebrating 250 Years</title>
-    <desc lang="en">Highlighting the people, places and events which have shaped our nation and our communities.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/9f7dbfba-2be5-4d5b-b2ea-972fa4650f71/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797134208013" />
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="2001">
-    <title lang="en">The Good Side</title>
-    <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/d5bc1efb-14b0-4912-9311-b186e00bd804/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797134370857" />
-  </programme>
-  <programme start="20261225233000 +0000" stop="20261225235829 +0000" channel="2001">
-    <title lang="en">The Rally Point: Meet Hawaii’s New Liberty Tree</title>
-    <desc lang="en">Meet Gus, Hawaii’s Liberty Tree, and learn about its connection to American history.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/B388E395-1BB0-406C-9A24-CE4F62575528/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797976612864" />
-  </programme>
-  <programme start="20261225235829 +0000" stop="20261226003013 +0000" channel="2001">
-    <title lang="en">Israel Kamakawiwo'ole: Beyond The Rainbow</title>
-    <desc lang="en">Explore the legendary musician's rise to stardom and his songwriting process.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/522DED45-00B2-4A84-BAA9-A2A6085C7154/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1798144832266" />
-  </programme>
-  <programme start="20261226003013 +0000" stop="20261226005257 +0000" channel="2001">
-    <title lang="en">A Quiet Legacy: The Ariyoshi Years</title>
-    <desc lang="en">A look inside the life and legacy of Hawaii's longest-serving governor.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/767AA4E8-E3AF-479C-8EFE-9D8A26606722/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1798144506519" />
-  </programme>
-  <programme start="20261226005257 +0000" stop="20261226015252 +0000" channel="2001">
-    <title lang="en">Cheap Eats: Episode 1</title>
-    <desc lang="en">Guy Hagi and friends show you where to get the best grinds for the best prices!</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/12B13069-2BBB-449D-AA7F-1FBDFAA6D351/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1798144857332" />
-  </programme>
-  <programme start="20261226015252 +0000" stop="20261226025104 +0000" channel="2001">
-    <title lang="en">Cheap Eats: Episode 2</title>
-    <desc lang="en">Guy Hagi and friends show you where to get the best grinds for the best prices!</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/D5B18533-6620-4B1C-B91F-69A789FAAEA9/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1798144880268" />
-  </programme>
-  <programme start="20261226025104 +0000" stop="20261226030000 +0000" channel="2001">
-    <title lang="en">InvestigateTV +</title>
-    <desc lang="en">In-depth reporting from award-winning journalists around the United States, uncovering solutions to help your family.</desc>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/84660e36-699c-46bb-823b-96a3c95b6e41/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1787004446644" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="2001">
-    <title lang="en">Hawaii News Now at 5:00</title>
-    <category lang="en">News</category>
-    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/495a8717-fbac-48d7-8e70-8a64954992fc/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776909048583" />
-  </programme>
   <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="2001">
     <title lang="en">Hawaii News Now at 5:30pm</title>
     <category lang="en">News</category>
@@ -1676,5 +1563,147 @@
     <desc lang="en">An investigative series examining systemic issues, consumer protection, public safety, and accountability.</desc>
     <category lang="en">News</category>
     <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/f7deed32-9f91-4f21-a2ca-24bc8638d337/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797088638618" />
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="2001">
+    <title lang="en">The Good Side</title>
+    <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/3ad1248f-6e72-4d3e-9247-a1eab8786842/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797088699958" />
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="2001">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/aeaa8885-7b64-4aaa-a861-cf41d3745319/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797124399685" />
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="2001">
+    <title lang="en">InvestigateTV+</title>
+    <desc lang="en">In-depth reporting from award-winning journalists around the United States, uncovering solutions to help your family.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/ab6ff76f-720a-4d41-a213-173132c156c6/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797124506715" />
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="2001">
+    <title lang="en">InvestigateTV+</title>
+    <desc lang="en">In-depth reporting from award-winning journalists around the United States, uncovering solutions to help your family.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/f13a8ea6-eb30-4bbc-a0a1-e7ccb80a6fa9/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797124558293" />
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="2001">
+    <title lang="en">Aging Untold</title>
+    <desc lang="en">Experts share aging, health and caregiving advice for people entering a new chapter of life.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8df1a93e-5430-412a-b170-2b9fae001f17/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797124907595" />
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="2001">
+    <title lang="en">Aging Untold</title>
+    <desc lang="en">Experts share aging, health and caregiving advice for people entering a new chapter of life.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/7b491c26-2812-4924-a76c-4ca97fd886d9/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797124988690" />
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="2001">
+    <title lang="en">Uncovered: ANF Investigates</title>
+    <desc lang="en">An investigative series examining systemic issues, consumer protection, public safety, and accountability.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/8f616808-39a3-416f-ac9d-df5a7efdacda/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797133630272" />
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="2001">
+    <title lang="en">We the People: Celebrating 250 Years</title>
+    <desc lang="en">Highlighting the people, places and events which have shaped our nation and our communities.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/9f7dbfba-2be5-4d5b-b2ea-972fa4650f71/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797134208013" />
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="2001">
+    <title lang="en">The Good Side</title>
+    <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/d5bc1efb-14b0-4912-9311-b186e00bd804/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797134370857" />
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270101234500 +0000" channel="2001">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/ad0b32ae-6366-449a-b5d1-fe7328709501/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797134459638" />
+  </programme>
+  <programme start="20270101234500 +0000" stop="20270102001816 +0000" channel="2001">
+    <title lang="en">The Rally Point: What’s Planned for 2027?</title>
+    <desc lang="en">Discover what’s planned for Hawaii’s America 250 commemoration in 2027 and how to get involved.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/79E5771F-EFEE-45F1-BE8A-977A0DA97E26/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797988869259" />
+  </programme>
+  <programme start="20270102001816 +0000" stop="20270102003000 +0000" channel="2001">
+    <title lang="en">Aging Untold</title>
+    <desc lang="en">Experts share aging, health and caregiving advice for people entering a new chapter of life.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/20feca58-8005-432a-8e0f-af0bdb00dc10/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797134561316" />
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="2001">
+    <title lang="en">InvestigateTV+</title>
+    <desc lang="en">In-depth reporting from award-winning journalists around the United States, uncovering solutions to help your family.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/938da56c-942c-4656-8ef8-49db2f067297/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797134606924" />
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="2001">
+    <title lang="en">The Good Side</title>
+    <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/b29f84cf-eafa-4ee5-bbe6-7c5c98896eca/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1787003992460" />
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="2001">
+    <title lang="en">Aging Untold</title>
+    <desc lang="en">Experts share aging, health and caregiving advice for people entering a new chapter of life.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/9673af80-eadc-4cf1-b769-5bde0df7b08a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1787004117232" />
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="2001">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/bae76a25-5005-467e-bd9f-8f4a515acdc9/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797134771314" />
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="2001">
+    <title lang="en">InvestigateTV +</title>
+    <desc lang="en">In-depth reporting from award-winning journalists around the United States, uncovering solutions to help your family.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/84660e36-699c-46bb-823b-96a3c95b6e41/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1787004446644" />
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 5:00</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/495a8717-fbac-48d7-8e70-8a64954992fc/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776909048583" />
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 5:30pm</title>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/3414d544-3232-4472-8a9d-26d216e3f28a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1776908395889" />
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 6:00</title>
+    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/cfdafdfd-5c4b-49f5-9ccc-85871e32987a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954872730" />
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="2001">
+    <title lang="en">Hawaii News Now at 6:30</title>
+    <desc lang="en">Major news from today and what to expect for your evening, can be found on Hawaii News Now at 6p. Chief Meteorologist Jennifer Robbins digs into your First Alert Weather forecast.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/0cc8cf95-d0f7-442d-998f-29b1828ee798/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1784954673892" />
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="2001">
+    <title lang="en">The Good Side</title>
+    <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/2b3091cc-e560-4404-b7db-6dd07021bbfb/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1787004856220" />
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="2001">
+    <title lang="en">Aging Untold</title>
+    <desc lang="en">Experts share aging, health and caregiving advice for people entering a new chapter of life.</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/0e27b55c-ad56-48f1-aa8d-ad3522678bdf/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1787005771137" />
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="2001">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
+    <category lang="en">News</category>
+    <icon src="https://image-resizer-cloud-cdn.api.graycms.quickplay.com/image/7f392040-e2f7-422e-8712-4e225394447a/aggr/0-16x9.jpg?width=1920&amp;scalingMode=matchWidth&amp;timestamp=1797200999409" />
   </programme>
 </tv>
